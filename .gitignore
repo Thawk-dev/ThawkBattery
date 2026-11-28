@@ -1,0 +1,10 @@
+# build output
+dist/
+*.exe
+res/app.res
+
+# local files
+ThawkBattery-rapor.txt
+*.log
+.vscode/
+.idea/
